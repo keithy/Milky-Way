@@ -1,14 +1,16 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import Banner from '../components/Banner.astro';
 const description = "404";
 ---
 <Layout pageTitle={description}>
     <div class="lost">
-        <div class="gif">
-            <img src="/images/404.webp" role="presentation" width="300" height="259" decoding="async">
-        </div>
+        <Banner
+            name="standing"
+            alt="An angel, arms folded, standing on a cloud"
+        />
         <h1 class="lost__header">{ description }</h1>
-        <p class="lost__body">It seems like you've wandered into the wrong forest!</p>
+        <p class="lost__body">We all like sheep have gone astray</p>
         <p>
             <a class="lost__link" href="/">Return Home</a>
         </p>

@@ -1,11 +1,18 @@
-# Angelic Infrastructure — the public website
+# Angelic-way — the site as a template
 
 > **We build the tools for you to use the best proven technologies.**
 >
 > If you want rapid iteration, want to repatriate your data, or hate
 > yaml — we can help.
 
-The site is at [angelic.gets-it.net](https://angelic.gets-it.net).
+This is the Angelic Infrastructure site, kept as a template for
+experimentation. It is the same site that is deployed at
+[angelic.gets-it.net](https://angelic.gets-it.net), with the same
+structure and the same artwork, and with less of the content filled in.
+
+The deployed site is built from the `website-angelic` repository, which
+is private. This copy lives in the gallery, beside the Astro starters it
+was made from, and is built by the gallery's own script.
 
 ## The categories
 
@@ -32,8 +39,10 @@ with their permission. See `NOTICE`.
 
 ## Building
 
+From the gallery's root:
+
 ```bash
-./build.sh
+./build.sh angelic-way
 ```
 
 The build stages the output and moves it into place. Astro empties its
@@ -42,8 +51,7 @@ mutagen watches — an emptying root halts the sync, and the box goes on
 serving the previous build.
 
 The node and pnpm versions come from the box's mise config, so the
-toolchain does not depend on what is installed globally. A fresh clone
-needs `mise trust` on that config before mise will run it.
+toolchain does not depend on what is installed globally.
 
 ## Licence
 

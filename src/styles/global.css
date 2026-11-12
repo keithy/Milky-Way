@@ -115,7 +115,7 @@
    *
    * bg5 is the one in use. The others are candidates that were tried
    * and set aside. */
-  --scene: url('/images/hh/both-circuits-bg5.jpeg');
+  --scene: url('/images/background/both-circuits-bg5.jpeg');
 }
 
 @property --zoom {
@@ -754,8 +754,16 @@ footer {
 
 /* 404 */
 .lost {
-  margin-top: 30%;
+  margin-top: 4rem;
   text-align: center;
+}
+
+/*
+ * The banner brings its own margin, and the heading would otherwise
+ * sit tight against the cloud. The gap belongs between them.
+ */
+.lost .banner {
+  margin-bottom: 2rem;
 }
 
 .lost__header {
